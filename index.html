@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d0b">
+<meta name="description" content="Guy Oliver's digital contact card, hardware lab and NExT v2 implant.">
+<title>D00mLink — Guy Oliver</title>
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script src="./profile.js" defer></script>
+<script src="./app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap nav">
+<a href="#top" class="wordmark"><span class="signal-logo" aria-hidden="true">⌁</span>D00m<span>Link</span></a>
+<nav aria-label="Main navigation"><a href="#contact">Contact</a><a href="#lab">Lab</a><a href="#implant">Implant</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<section class="hero" id="top">
+<div class="hero-copy">
+<p class="eyebrow"><span class="dot"></span> NFC DIGITAL IDENTITY</p>
+<h1>Guy Oliver<span class="cursor">_</span></h1>
+<p class="role" id="role">Technology &amp; cybersecurity enthusiast</p>
+<p class="intro" id="bio">Welcome to my digital contact card. Explore my hardware lab, projects and the tiny chip that brought you here.</p>
+<div class="actions"><a class="button primary" id="save-contact" href="./contact.vcf" download>Save contact <span aria-hidden="true">＋</span></a><button class="button ghost" id="share">Share profile</button></div>
+<p class="feedback" id="status" role="status" aria-live="polite"></p>
+</div>
+<div class="hero-art" aria-hidden="true">
+<div class="radar-ring ring1"></div><div class="radar-ring ring2"></div><div class="radar-ring ring3"></div><div class="radar-ring ring4"></div>
+<div class="crosshair cross-x"></div><div class="crosshair cross-y"></div>
+<div class="chip"><div class="chip-coil"></div><div class="chip-core"></div><div class="chip-led"></div></div>
+<span class="art-label top-label">NExT v2</span><span class="art-label bottom-label">125 kHz / 13.56 MHz</span>
+</div>
+</section>
+<section id="contact" class="section">
+<div class="section-head"><h2>Connect</h2><p>My digital business card</p></div>
+<div class="connect-grid">
+<div class="contact-card"><span class="monogram" aria-hidden="true">GO</span><div><h3 id="contact-name">Guy Oliver</h3><p id="contact-role">Technology &amp; cybersecurity enthusiast</p><p id="contact-organisation" hidden></p></div></div>
+<div class="link-stack">
+<div class="social" id="linkedin-row"><span class="social-icon">in</span><div><strong>LinkedIn</strong><small>Professional profile</small></div><span class="pending">Not added</span></div>
+<div class="social" id="github-row"><span class="social-icon mono">&lt;/&gt;</span><div><strong>GitHub</strong><small>Code &amp; projects</small></div><span class="pending">Not added</span></div>
+<div class="social" id="email-row"><span class="social-icon">@</span><div><strong>Email</strong><small>Get in touch</small></div><span class="pending">Not added</span></div>
+</div></div></section>
+<section id="lab" class="section">
+<div class="section-head"><h2>Hardware lab</h2><p>Personal builds and experiments</p></div>
+<div class="projects" id="projects">
+<details class="project"><summary><span class="project-icon">▣</span><span><strong>D00mStation</strong><small>Workstation · Lenovo P520</small></span><span class="plus">+</span></summary><p>Windows 11 workstation with an RTX 3060 and 32 GB RAM, used for hardware experiments, development and local lab work.</p></details>
+<details class="project"><summary><span class="project-icon">◎</span><span><strong>Ragnar</strong><small>Raspberry Pi · sensing</small></span><span class="plus">+</span></summary><p>A Raspberry Pi Zero 2 W with an e-paper display, exploring network monitoring and sensing within a personal lab.</p></details>
+<details class="project"><summary><span class="project-icon">≈</span><span><strong>D00magotchi</strong><small>Raspberry Pi · wireless research</small></span><span class="plus">+</span></summary><p>A compact Raspberry Pi wireless research platform for experiments on authorised networks.</p></details>
+<details class="project"><summary><span class="project-icon">⌘</span><span><strong>D00mputer</strong><small>M5Stack · Cardputer Zero</small></span><span class="plus">+</span></summary><p>A pocket-sized Linux lab for coding, portable tools and RFID research.</p></details>
+<details class="project"><summary><span class="project-icon">◉</span><span><strong>RFID / NFC lab</strong><small>Proxmark3 · Chameleon Ultra</small></span><span class="plus">+</span></summary><p>Exploring RFID and NFC technology using a Proxmark3 Easy, Chameleon Ultra and compatible test tags.</p></details>
+<details class="project"><summary><span class="project-icon">⌁</span><span><strong>D00mSignal</strong><small>SDR · amateur radio</small></span><span class="plus">+</span></summary><p>Radio experiments with RTL-SDR, amateur radio and satellite reception.</p></details>
+</div>
+</section>
+<section id="implant" class="section implant-section">
+<div class="section-head"><h2>The implant</h2><p>Digital identity, under the skin</p></div>
+<div class="implant-panel">
+<div class="implant-top"><div><p class="eyebrow">DANGEROUS THINGS</p><h3>NExT v2</h3><p>A passive dual-frequency RFID and NFC implant in a bioglass capsule. A compatible NFC reader can open this profile by reading its stored URL.</p></div><span class="implant-symbol" aria-hidden="true">⌁</span></div>
+<dl class="specs"><div><dt>High frequency</dt><dd>13.56 MHz</dd><small>NTAG I²C · NFC Type 2</small></div><div><dt>Low frequency</dt><dd>125 kHz</dd><small>T5577 · compatible legacy RFID</small></div><div><dt>Writable NFC memory</dt><dd>888 bytes</dd><small>Stores a URL or other NFC records</small></div><div><dt>Power</dt><dd>Passive</dd><small>Field-powered LED · no battery</small></div></dl>
+<p class="note">The implant stores the link, not this website. The page can change without rewriting the chip.</p><a class="source-link" href="https://dangerousthings.com/products/next-v2/" target="_blank" rel="noopener noreferrer">Manufacturer specifications</a>
+</div></section>
+</main>
+<footer class="wrap footer"><a class="wordmark" href="#top">D00m<span>Link</span></a><p>Personal projects · RFID · NFC</p><a href="#top">Back to top</a></footer>
+<noscript><p class="noscript">JavaScript is disabled. Your contact card can still be downloaded, and projects remain accessible.</p></noscript>
+</body></html>
